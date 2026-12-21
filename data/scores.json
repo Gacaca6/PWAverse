@@ -1,131 +1,131 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-21",
   "scores": {
     "excalidraw": {
       "installability": "good",
       "offline": "good",
       "ios": "good",
       "grade": "A",
-      "checked": "2026-12-15"
+      "checked": "2026-12-21"
     },
     "hano-bus": {
       "installability": "good",
       "offline": "good",
       "ios": "good",
       "grade": "A",
-      "checked": "2026-12-15"
+      "checked": "2026-12-21"
     },
     "kina-wige": {
       "installability": "good",
       "offline": "good",
       "ios": "good",
       "grade": "A",
-      "checked": "2026-12-15"
+      "checked": "2026-12-21"
     },
     "monkeytype": {
       "installability": "good",
       "offline": "good",
       "ios": "ok",
       "grade": "A",
-      "checked": "2026-12-15"
+      "checked": "2026-12-21"
     },
     "musi-me": {
       "installability": "good",
       "offline": "good",
       "ios": "good",
       "grade": "A",
-      "checked": "2026-12-15"
+      "checked": "2026-12-21"
     },
     "photopea": {
       "installability": "good",
       "offline": "unknown",
       "ios": "good",
       "grade": "B",
-      "checked": "2026-12-15"
+      "checked": "2026-12-21"
     },
     "pinterest": {
       "installability": "good",
       "offline": "unknown",
       "ios": "good",
       "grade": "B",
-      "checked": "2026-12-15"
+      "checked": "2026-12-21"
     },
     "poetry-assistant": {
       "installability": "good",
       "offline": "good",
       "ios": "good",
       "grade": "A",
-      "checked": "2026-12-15"
+      "checked": "2026-12-21"
     },
     "spotify-web": {
       "installability": "good",
       "offline": "unknown",
       "ios": "poor",
       "grade": "B",
-      "checked": "2026-12-15"
+      "checked": "2026-12-21"
     },
     "squoosh": {
       "installability": "good",
       "offline": "unknown",
       "ios": "good",
       "grade": "B",
-      "checked": "2026-12-15"
+      "checked": "2026-12-21"
     },
     "starbucks": {
       "installability": "unknown",
       "offline": "unknown",
       "ios": "unknown",
       "grade": "?",
-      "checked": "2026-12-15"
+      "checked": "2026-12-21"
     },
     "svgomg": {
       "installability": "good",
       "offline": "good",
       "ios": "good",
       "grade": "A",
-      "checked": "2026-12-15"
+      "checked": "2026-12-21"
     },
     "telegram-web": {
       "installability": "good",
       "offline": "good",
       "ios": "good",
       "grade": "A",
-      "checked": "2026-12-15"
+      "checked": "2026-12-21"
     },
     "tweetforge": {
       "installability": "good",
       "offline": "good",
       "ios": "good",
       "grade": "A",
-      "checked": "2026-12-15"
+      "checked": "2026-12-21"
     },
     "uber": {
       "installability": "good",
       "offline": "unknown",
       "ios": "ok",
       "grade": "B",
-      "checked": "2026-12-15"
+      "checked": "2026-12-21"
     },
     "vscode-dev": {
       "installability": "unknown",
       "offline": "good",
       "ios": "poor",
       "grade": "B",
-      "checked": "2026-12-15"
+      "checked": "2026-12-21"
     },
     "wayfind": {
       "installability": "good",
       "offline": "good",
       "ios": "good",
       "grade": "A",
-      "checked": "2026-12-15"
+      "checked": "2026-12-21"
     },
     "x-twitter": {
-      "installability": "good",
+      "installability": "poor",
       "offline": "unknown",
-      "ios": "good",
-      "grade": "B",
-      "checked": "2026-12-15"
+      "ios": "poor",
+      "grade": "C",
+      "checked": "2026-12-21"
     }
   }
 }
