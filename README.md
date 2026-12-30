@@ -62,6 +62,7 @@ git clone https://github.com/Gacaca6/PWAverse.git
 cd PWAverse
 
 # with Python
+# Requires Python 3.
 python -m http.server 8080
 
 # or with Node
