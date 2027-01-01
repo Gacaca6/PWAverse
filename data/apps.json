@@ -14,6 +14,22 @@
   ],
   "apps": [
     {
+      "id": "drawmini",
+      "name": "DrawMini",
+      "url": "https://drawmini.com/app/",
+      "description": "Free drawing app with the Windows 11 Paint layout in the browser. Works offline after the first load, no account needed.",
+      "category": "Design & Creativity",
+      "iconLetter": "D",
+      "iconColor": "#2563eb",
+      "tags": [
+        "offline",
+        "no-account",
+        "drawing"
+      ],
+      "added": "2026-12-20",
+      "submittedBy": "KrystianKu"
+    },
+    {
       "id": "excalidraw",
       "name": "Excalidraw",
       "url": "https://excalidraw.com",
@@ -21,7 +37,11 @@
       "category": "Design & Creativity",
       "iconLetter": "E",
       "iconColor": "#6965db",
-      "tags": ["offline", "open-source", "collaboration"],
+      "tags": [
+        "offline",
+        "open-source",
+        "collaboration"
+      ],
       "added": "2026-07-10",
       "submittedBy": "pwaverse"
     },
@@ -33,7 +53,10 @@
       "category": "Design & Creativity",
       "iconLetter": "P",
       "iconColor": "#18a497",
-      "tags": ["offline", "pro-tools"],
+      "tags": [
+        "offline",
+        "pro-tools"
+      ],
       "added": "2026-07-10",
       "submittedBy": "pwaverse"
     },
@@ -45,7 +68,11 @@
       "category": "Utilities",
       "iconLetter": "S",
       "iconColor": "#ff3385",
-      "tags": ["offline", "open-source", "privacy"],
+      "tags": [
+        "offline",
+        "open-source",
+        "privacy"
+      ],
       "added": "2026-07-10",
       "submittedBy": "pwaverse"
     },
@@ -57,7 +84,10 @@
       "category": "Developer Tools",
       "iconLetter": "V",
       "iconColor": "#0097a7",
-      "tags": ["offline", "open-source"],
+      "tags": [
+        "offline",
+        "open-source"
+      ],
       "added": "2026-07-10",
       "submittedBy": "pwaverse"
     },
@@ -69,7 +99,10 @@
       "category": "Developer Tools",
       "iconLetter": "⌘",
       "iconColor": "#0078d4",
-      "tags": ["file-system-access", "pro-tools"],
+      "tags": [
+        "file-system-access",
+        "pro-tools"
+      ],
       "added": "2026-07-10",
       "submittedBy": "pwaverse"
     },
@@ -81,7 +114,10 @@
       "category": "Games & Fun",
       "iconLetter": "M",
       "iconColor": "#e2b714",
-      "tags": ["open-source", "keyboard-first"],
+      "tags": [
+        "open-source",
+        "keyboard-first"
+      ],
       "added": "2026-07-10",
       "submittedBy": "pwaverse"
     },
@@ -93,7 +129,10 @@
       "category": "Social",
       "iconLetter": "P",
       "iconColor": "#e60023",
-      "tags": ["install-prompt", "case-study"],
+      "tags": [
+        "install-prompt",
+        "case-study"
+      ],
       "added": "2026-07-10",
       "submittedBy": "pwaverse"
     },
@@ -105,7 +144,10 @@
       "category": "Social",
       "iconLetter": "X",
       "iconColor": "#1a1a1a",
-      "tags": ["push-notifications", "case-study"],
+      "tags": [
+        "push-notifications",
+        "case-study"
+      ],
       "added": "2026-07-10",
       "submittedBy": "pwaverse"
     },
@@ -117,7 +159,9 @@
       "category": "Music & Audio",
       "iconLetter": "S",
       "iconColor": "#1db954",
-      "tags": ["media-controls"],
+      "tags": [
+        "media-controls"
+      ],
       "added": "2026-07-10",
       "submittedBy": "pwaverse"
     },
@@ -129,7 +173,10 @@
       "category": "Social",
       "iconLetter": "T",
       "iconColor": "#2aabee",
-      "tags": ["push-notifications", "messaging"],
+      "tags": [
+        "push-notifications",
+        "messaging"
+      ],
       "added": "2026-07-10",
       "submittedBy": "pwaverse"
     },
@@ -141,7 +188,10 @@
       "category": "Travel & Food",
       "iconLetter": "S",
       "iconColor": "#00704a",
-      "tags": ["offline", "case-study"],
+      "tags": [
+        "offline",
+        "case-study"
+      ],
       "added": "2026-07-10",
       "submittedBy": "pwaverse"
     },
@@ -153,7 +203,10 @@
       "category": "Travel & Food",
       "iconLetter": "U",
       "iconColor": "#000000",
-      "tags": ["low-bandwidth", "case-study"],
+      "tags": [
+        "low-bandwidth",
+        "case-study"
+      ],
       "added": "2026-07-10",
       "submittedBy": "pwaverse"
     },
@@ -165,7 +218,11 @@
       "category": "Education",
       "iconLetter": "K",
       "iconColor": "#f59e0b",
-      "tags": ["offline", "kids", "made-in-rwanda"],
+      "tags": [
+        "offline",
+        "kids",
+        "made-in-rwanda"
+      ],
       "added": "2026-07-10",
       "submittedBy": "Gacaca6"
     },
@@ -177,7 +234,10 @@
       "category": "Lifestyle",
       "iconLetter": "W",
       "iconColor": "#0e7490",
-      "tags": ["offline", "faith"],
+      "tags": [
+        "offline",
+        "faith"
+      ],
       "added": "2026-07-10",
       "submittedBy": "Gacaca6"
     },
@@ -189,7 +249,11 @@
       "category": "Music & Audio",
       "iconLetter": "M",
       "iconColor": "#e11d48",
-      "tags": ["offline", "ios-friendly", "media"],
+      "tags": [
+        "offline",
+        "ios-friendly",
+        "media"
+      ],
       "added": "2026-07-10",
       "submittedBy": "Gacaca6"
     },
@@ -201,7 +265,11 @@
       "category": "Travel & Food",
       "iconLetter": "H",
       "iconColor": "#16a34a",
-      "tags": ["realtime", "low-bandwidth", "made-in-rwanda"],
+      "tags": [
+        "realtime",
+        "low-bandwidth",
+        "made-in-rwanda"
+      ],
       "added": "2026-07-10",
       "submittedBy": "Gacaca6"
     },
@@ -213,7 +281,10 @@
       "category": "Design & Creativity",
       "iconLetter": "P",
       "iconColor": "#7c3aed",
-      "tags": ["ai", "writing"],
+      "tags": [
+        "ai",
+        "writing"
+      ],
       "added": "2026-07-10",
       "submittedBy": "Gacaca6"
     },
@@ -225,7 +296,11 @@
       "category": "Productivity",
       "iconLetter": "T",
       "iconColor": "#0ea5e9",
-      "tags": ["ai", "writing", "social-media"],
+      "tags": [
+        "ai",
+        "writing",
+        "social-media"
+      ],
       "added": "2026-07-10",
       "submittedBy": "Gacaca6"
     }
