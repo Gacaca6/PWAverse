@@ -26,6 +26,18 @@
       "submittedBy": "pwaverse"
     },
     {
+      "id": "parle-french-sound-lookup",
+      "name": "Parle French Sound Lookup",
+      "url": "https://levindong2026.github.io/parle-french-pronunciation-data/sound-lookup/",
+      "description": "Search 35 French sounds by spelling or IPA. Compare words like tout and oui, then look up other spellings offline after the first load.",
+      "category": "Education",
+      "iconLetter": "P",
+      "iconColor": "#ad2440",
+      "tags": ["french", "pronunciation", "offline", "language-learning"],
+      "added": "2026-12-13",
+      "submittedBy": "levindong2026"
+    },
+    {
       "id": "photopea",
       "name": "Photopea",
       "url": "https://www.photopea.com",
